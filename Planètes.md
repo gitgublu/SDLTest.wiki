@@ -39,4 +39,6 @@ Ensuite, enchainez sur les autres planètes ou, si vous avez fini, passez aux pa
 11. `10//vitesse en x`
 12. `3//vitesse en y`
 
+***
+
 * [Retourner à la page principale](https://github.com/gitgublu/SDLTest/wiki)
