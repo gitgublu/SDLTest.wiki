@@ -33,3 +33,17 @@ Le moteur assignera dans l'ordre ces textures à votre entité:
 5. 2
 6. 3
 7. et ainsi de suite...
+
+### Créer ses propres textures pour SDLTest
+
+Tout d'abord, il faut savoir que le moteur ne lit que les bitmap (format bmp). Le canal alpha est admis sur toutes les textures. Ensuite, tout dépend de l'objet que vous voulez texturer. Si c'est:
+#### Une entité ou une planète:
+Pour une texture d'entité/planète, les dimensions sont libres mais:
+* Plus votre image prend de pixels, plus elle en prendra dans le jeu.
+* Les dimensions habituelles sont de 64X64 pour les entités
+#### Une carte:
+Sachez tout d'abord que, dans la mesure où vous voulez créer une carte, la transparence est inutile puisqu'il n y a rien derrière la carte. Ensuite les dimensions d'une carte sont tout à fait libres. Or la taille de votre carte est aussi celle de l'arène. Les dimensions définiront donc d'une certaine façon la difficulté du niveau (pour un niveau de types "restez dans l'arène").
+#### Une image de début ou fin de niveau:
+Si vous voulez créer un tel type d'image, sachez que ces images prennent entièrement la taille de l'écran. Les dimensions sont libres mais si elles sont inférieurs à celles de l'écran, l'image sera étirée. Le canal alpha n'est pas recommandé pour ce type d'image.
+#### Tout autre type d'image d'interface:
+Il n'est pas recommander de retoucher l'interface. Or si vous désirez le faire quand même, sachez que les dimensions sont restreintes et qu'il vous faudra les respecter. Tout agrandissement sera compensé par un rapetissement à l'écran et réciproquement.
