@@ -1,4 +1,4 @@
-### Les entités
+## Les entités
 
 Les entités constituent tout les objets en mesure de bouger dans l'espace de la carte de votre jeu. Les entités sont crées par un script qui lit la liste d'entités de votre fichier. Comme pour les textures, le nombre d'entités doit être renseigné dans l'entête. La liste d'entité se situe juste après celle des textures. Une entité est définie par plusieurs variables qu'il vous faudra initialiser dans la liste. Tout d'abord une texture animée doit être définie. Elle représente la texture initiale de l'entité. Exemple:
 1. `3`
@@ -36,7 +36,7 @@ Les deux suivent sont des vecteurs et consternent respectivement la position et 
 
 la définition d'entité se termine par une dernière valeur qui est habituellement le niveau de carburent.
 
-## Exemple d'entité
+### Exemple d'entité
 1. `3//texture`
 2. `3`
 3. `4`
