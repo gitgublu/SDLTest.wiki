@@ -1,4 +1,4 @@
-### L'entête
+## L'entête
 
 Dans SDLTest, chaque fichier level possède une entête avec ces trois éléments:
 * Le nombre de textures
