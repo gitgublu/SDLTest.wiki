@@ -1,5 +1,5 @@
-### Les textures
-## Dans le fichier de niveau
+## Les textures
+### Dans le fichier de niveau
 
 toutes les textures que vous allez utiliser dans votre niveau (à part les textures spatiales comme celles de l'interface qui sont automatiquement chargés dans un tableau) sont chargés à partir de la liste de texture du niveau. Cette liste comprend autant de chemins qu'indiqué dans l'entête et se situe juste après cette dernière. Voici un exemple:
 1. `maplv1.bmp//textures...`
@@ -11,7 +11,7 @@ toutes les textures que vous allez utiliser dans votre niveau (à part les textu
 
 Les chemins sont relatifs à l'exécutable et tout fichier se situant dans un dossier nom_du_dossier situé dans le dossier parent de l'exécutable aura pour chemin: nom_du_dossier/nom_du_fichier .
 
-## Textures animées
+### Textures animées
 
 Les textures animées sont utiliser sur les entités et planètes pour donner une sorte d'impression de mouvement sur pace de l'objet. Elles se composent de 3 valeurs:
 * l'index de la texture où commence l'animation (l'index est relatif à la liste de texture. Les textures prennent des index croissants au fur et à mesure que l'on descend dans la liste. ! La première texture prend l'index 0 !).
